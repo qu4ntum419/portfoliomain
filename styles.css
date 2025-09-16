@@ -300,6 +300,11 @@ body {
     display: flex;
     gap: 15px;
 }
+.projectlink1 {
+    gap: 15px;
+    margin-bottom: 60px;
+    text-align: center;
+}
 
 .link {
     color: #4A90E2;
@@ -319,7 +324,9 @@ body {
 }
 
 .contact-form {
+    align-items: center;
     max-width: 600px;
+    width: 600px;
     margin: 0 auto;
     display: flex;
     flex-direction: column;
@@ -412,4 +419,37 @@ body {
     .projects-grid {
         grid-template-columns: 1fr;
     }
+}
+/* Loading Spinner */
+.loading-spinner {
+    text-align: center;
+    font-size: 1rem;
+    color: #4A90E2;
+    margin-top: 10px;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Enhanced Success/Error Messages */
+.success-message {
+    color: #2ecc71;
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    background: rgba(46, 204, 113, 0.1);
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+.error-message {
+    color: #e74c3c;
+    font-size: 0.9rem;
+    margin-top: 5px;
+    display: none;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
 }

@@ -6,6 +6,8 @@
     <title>my portfolio</title>
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 <body>
     <!-- Navigation -->
@@ -85,7 +87,7 @@
                         <h3>Web-based Attendance System</h3>
                         <p>A full-stack Attendance system which facilitates PHP and SQL Database.</p>
                         <div class="project-links">
-                             <a href="portfolio.html" class="link">View all projects</a>
+                             <a href="pi1.html" class="link">View project</a>
                             
                         </div>
                     </div>
@@ -98,7 +100,7 @@
                             A python-based GUI to check the integrity checker that utilizes Hash-funtion for verification.
                         </p>
                         <div class="project-links">
-                             <a href="portfolio.html" class="link">View all projects</a>
+                             <a href="pi2.html" class="link">View project</a>
                             
                         </div>
                     </div>
@@ -109,13 +111,18 @@
                         <h3>Web-based portfolio</h3>
                         <p>This very site! Built with vanilla HTML, CSS, and JavaScript.</p>
                         <div class="project-links">
-                            <a href="portfolio.html" class="link">View all projects</a>
+                            <a href="pi3.html" class="link">View project</a>
                             
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+        <br>
+         <div class="projectlink1">
+                            <a href="portfolio.html" class="link">View all projects</a>
+                            
+                        </div>
     </section>
 
     <!-- Contact Section -->
@@ -123,10 +130,26 @@
         <div class="container">
             <h2 class="section-title">Get In Touch</h2>
             <form class="contact-form" id="contactForm">
-                <input type="text" placeholder="Your Name" required>
-                <input type="email" placeholder="Your Email" required>
-                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                <div class="form-group"> <!-- New: Subject field -->
+                    <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    <span class="error-message" id="subjectError"></span>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
                 <button type="submit" class="btn btn-primary">Send Message</button>
+                <div class="loading-spinner" id="loadingSpinner" style="display: none;">Sending...</div> 
+                <!-- New: Loading indicator -->
+                <div class="success-message" id="successMessage"></div>
             </form>
         </div>
     </section>
